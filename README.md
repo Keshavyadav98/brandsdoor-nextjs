@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The Brands Door — Next.js website
 
-## Getting Started
+Rebuild of the old static Bootstrap site (`D:\well-known (1)`) in **Next.js 16 + Tailwind CSS 4**.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # development → http://localhost:3000
+npm run build    # production build
+npm start        # serve the production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where things live
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Path | What it is |
+| --- | --- |
+| `app/page.tsx` | Homepage |
+| `app/about`, `app/contact` | About and Contact pages |
+| `app/[slug]/page.tsx` | Shared template for all service pages (SEO, Google Ads, Bulk SMS …) |
+| `content/pages/*.html` | Body text of each service page, converted from the old site |
+| `content/pages.json` | Title / meta description / URL for each service page |
+| `components/` | Header, footer, carousels, forms, floating WhatsApp button … |
+| `lib/site.ts` | **Phone numbers, email, address, social links and the menu** — edit here |
+| `public/image`, `public/image1` | Images copied from the old site (only the ones in use) |
+| `scripts/migrate.js` | Script that converted the old `.html` pages into `content/pages` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Editing a service page
 
-## Learn More
+Edit its file in `content/pages/<slug>.html` (plain HTML; Tailwind classes work).
+To re-convert everything from the old site instead (this overwrites manual edits):
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+node scripts/migrate.js "D:/well-known (1)" .
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Forms
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The site has no backend, so the quote/contact forms validate input and then open
+**WhatsApp** with the enquiry pre-filled to the number in `lib/site.ts`.
+Connect an email service or CRM later if you want submissions stored.
 
-## Deploy on Vercel
+### Social links
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The social icons point to `#` (as on the old site). Put the real profile URLs in `lib/site.ts`.

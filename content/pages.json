@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "application-design",
+    "legacy": "Application.html",
+    "title": "Application Development",
+    "description": "",
+    "heading": "Application Development",
+    "quote": true
+  },
+  {
+    "slug": "bulk-sms",
+    "legacy": "BULKSMS.html",
+    "title": "Social media marketing",
+    "description": "",
+    "heading": "BULK SMS SERVICES",
+    "quote": true
+  },
+  {
+    "slug": "crm-design",
+    "legacy": "CRMDevelopment.html",
+    "title": "CRM Development",
+    "description": "",
+    "heading": "Customer Relationship Management (CRM) Solutions",
+    "quote": true
+  },
+  {
+    "slug": "content-writing",
+    "legacy": "Content-Writing.html",
+    "title": "Content Writing",
+    "description": "",
+    "heading": "Content Writing",
+    "quote": true
+  },
+  {
+    "slug": "dynamic-web-design",
+    "legacy": "DyanamicWebDesign.html",
+    "title": "StaticWebDesign",
+    "description": "",
+    "heading": "Dynamic Website Design Services",
+    "quote": true
+  },
+  {
+    "slug": "ecommerce-portal",
+    "legacy": "Ecommerce.html",
+    "title": "e-commerce Plateform",
+    "description": "",
+    "heading": "ESTABLISH YOUR PRESENCE IN SOCIAL MEDIA PLATFORM",
+    "quote": true
+  },
+  {
+    "slug": "email-marketing",
+    "legacy": "Email.html",
+    "title": "Transactiong Sms",
+    "description": "",
+    "heading": "Email Marketing Solutions",
+    "quote": true
+  },
+  {
+    "slug": "google-ads",
+    "legacy": "GoogleAds.html",
+    "title": "Social media marketing",
+    "description": "",
+    "heading": "Build your company’s website to grow your business",
+    "quote": false
+  },
+  {
+    "slug": "graphic-design",
+    "legacy": "GraphicDesign.html",
+    "title": "Graphic Design",
+    "description": "",
+    "heading": "Graphic Design",
+    "quote": true
+  },
+  {
+    "slug": "ivr-services",
+    "legacy": "IVR.html",
+    "title": "IVR SOLUTIONS",
+    "description": "",
+    "heading": "IVR SOLUTIONS",
+    "quote": true
+  },
+  {
+    "slug": "mobile-application",
+    "legacy": "MobileApplication.html",
+    "title": "Mobile Application",
+    "description": "",
+    "heading": "Android App Development",
+    "quote": true
+  },
+  {
+    "slug": "off-page-optimization",
+    "legacy": "OffPage.html",
+    "title": "Off Page Optionmization",
+    "description": "",
+    "heading": "Organic SEO - Off Page Optimization",
+    "quote": true
+  },
+  {
+    "slug": "on-page-optimization",
+    "legacy": "OnPage.html",
+    "title": "On Page Optionmization",
+    "description": "",
+    "heading": "Organic SEO - On Page Optimization",
+    "quote": true
+  },
+  {
+    "slug": "promotional-sms",
+    "legacy": "PromotionSms.html",
+    "title": "Promotion Sms",
+    "description": "",
+    "heading": "Bulk SMS services will help you understand your target audience better and give you the ability to reach them anywhere, at any time. They will enable you to automate all communicational processes and reduce operational costs. Most of them provide identical services but have different features, levels of customer care, prices, infrastructure, and technological advancements. This is why it is important to understand what is of priority to your business before making the pick.",
+    "quote": true
+  },
+  {
+    "slug": "seo",
+    "legacy": "SEO.html",
+    "title": "SEO",
+    "description": "",
+    "heading": "Affordable SEO Services in India",
+    "quote": true
+  },
+  {
+    "slug": "social-media-ads",
+    "legacy": "SocialMediaAds.html",
+    "title": "Social media Das",
+    "description": "",
+    "heading": "ESTABLISH YOUR PRESENCE IN SOCIAL MEDIA PLATFORM",
+    "quote": true
+  },
+  {
+    "slug": "software-design",
+    "legacy": "SoftwareDevelopment.html",
+    "title": "Social media marketing",
+    "description": "",
+    "heading": "Software Development",
+    "quote": true
+  },
+  {
+    "slug": "video-editing",
+    "legacy": "VedioEdition.html",
+    "title": "Video Edtion",
+    "description": "",
+    "heading": "Video Editing",
+    "quote": true
+  },
+  {
+    "slug": "website-designing",
+    "legacy": "Website-Designing.html",
+    "title": "WebSite Designing",
+    "description": "",
+    "heading": "WEBSITE DESIGNING",
+    "quote": true
+  },
+  {
+    "slug": "website-development",
+    "legacy": "Website-development.html",
+    "title": "WebSite Development",
+    "description": "",
+    "heading": "WEB DEVELOPMENT",
+    "quote": true
+  },
+  {
+    "slug": "blog",
+    "legacy": "blog.html",
+    "title": "Blog",
+    "description": "",
+    "heading": "thebrandsdoor Blog",
+    "quote": true
+  },
+  {
+    "slug": "content-optimization",
+    "legacy": "content-pageOptimization.html",
+    "title": "Content Optionmization",
+    "description": "",
+    "heading": "Content Writing Services",
+    "quote": true
+  },
+  {
+    "slug": "customised-portal",
+    "legacy": "customize.html",
+    "title": "Customized Website",
+    "description": "",
+    "heading": "Costomize Website Design Services",
+    "quote": true
+  },
+  {
+    "slug": "certificates",
+    "legacy": "privacy-policy.html",
+    "title": "Privacy-policy",
+    "description": "",
+    "heading": "WELCOME TO THE BRANDS DOOR PVT LTD.",
+    "quote": false
+  },
+  {
+    "slug": "social-media-marketing",
+    "legacy": "socialmediamaeketing.html",
+    "title": "Social media marketing",
+    "description": "",
+    "heading": "We turn Advertising into Profit!",
+    "quote": false
+  },
+  {
+    "slug": "transactional-sms",
+    "legacy": "transtion.html",
+    "title": "Transactiong Sms",
+    "description": "",
+    "heading": "FREQUENTLY ASKED QUESTIONS?",
+    "quote": true
+  },
+  {
+    "slug": "whatsapp-marketing",
+    "legacy": "whatsapp.html",
+    "title": "Transactiong Sms",
+    "description": "",
+    "heading": "whatsaap Marketing Solutions",
+    "quote": true
+  }
+]

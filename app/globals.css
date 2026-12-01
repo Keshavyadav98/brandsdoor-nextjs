@@ -1,26 +1,77 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* migrated legacy page fragments carry Tailwind classes too */
+@source "../content";
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@theme {
+  --color-brand-50: #fff1f1;
+  --color-brand-100: #ffdfe0;
+  --color-brand-500: #f4252c;
+  --color-brand-600: #e10f17;
+  --color-brand-700: #bd0a11;
+  --color-accent-300: #fde27a;
+  --color-accent-400: #f8d32a;
+  --color-accent-500: #ecc008;
+  --color-ink-900: #16202a;
+  --color-ink-800: #1f2d3a;
+  --color-ink-700: #273746;
+  --color-ink-500: #55697c;
+  --color-mist: #f4f7fa;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-float: float 4s ease-in-out infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { @apply bg-white text-ink-800 font-sans antialiased; }
+  h1, h2, h3, h4, h5, h6 { @apply font-display text-ink-900; }
+  ::selection { @apply bg-brand-500 text-white; }
+}
+
+@utility container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold
+    transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-[.98];
+}
+@utility btn-primary { @apply btn bg-brand-600 text-white shadow-lg shadow-brand-600/25 hover:bg-brand-700 hover:shadow-brand-600/40 focus-visible:outline-brand-600; }
+@utility btn-accent { @apply btn bg-accent-400 text-ink-900 hover:bg-accent-300 focus-visible:outline-accent-400; }
+@utility btn-outline { @apply btn border-2 border-brand-600 text-brand-600 hover:bg-brand-600 hover:text-white; }
+@utility eyebrow { @apply text-xs font-bold uppercase tracking-[.2em] text-brand-600; }
+@utility field {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-slate-400
+    transition focus:border-brand-500 focus:outline-none focus:ring-4 focus:ring-brand-500/15;
+}
+@utility field-error { @apply border-brand-500 ring-4 ring-brand-500/10; }
+
+/* Typography for migrated legacy pages */
+.legacy-content {
+  @apply prose prose-slate max-w-none prose-headings:font-display prose-headings:text-ink-900
+    prose-h2:text-2xl prose-h3:text-xl prose-a:text-brand-600 prose-a:no-underline hover:prose-a:underline
+    prose-img:rounded-xl prose-img:my-4 prose-li:my-1 sm:prose-lg;
+}
+.legacy-content img { display: inline-block; }
+.legacy-content table { @apply block overflow-x-auto; }
+.legacy-content .flex.flex-wrap > * { @apply mb-4; }
+
+/* reveal-on-scroll */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .animate-marquee, .animate-float { animation: none !important; }
 }
