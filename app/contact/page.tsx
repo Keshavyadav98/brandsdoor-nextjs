@@ -54,7 +54,7 @@ export default function ContactPage() {
               <div className="overflow-hidden rounded-3xl shadow-xl ring-1 ring-slate-100">
                 <iframe
                   title="The Brands Door office location"
-                  src="https://www.google.com/maps?q=Rise+Shoplex+Techzone+4+Greater+Noida+West&output=embed"
+                  src="https://www.google.com/maps?q=Golden+I+Techzone+4+Greater+Noida+West&output=embed"
                   className="h-80 w-full border-0"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

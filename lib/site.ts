@@ -6,7 +6,7 @@ export const site = {
   whatsapp: "919718358080",
   email: "info@thebrandsdoor.com",
   web: "www.thebrandsdoor.com",
-  address: ["Rise Shoplex, N-05, Second floor", "Sector Techzone 4", "Greater Noida West-201306"],
+  address: ["C-337A & 337B, 3rd Floor, Golden I", "Techzone 4, Greater Noida West", "Gautam Buddha Nagar, Uttar Pradesh-201306"],
   social: [
     { label: "Facebook", href: "#", icon: "facebook" },
     { label: "Instagram", href: "#", icon: "instagram" },
