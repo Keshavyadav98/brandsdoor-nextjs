@@ -7,7 +7,7 @@ import SocialIcon from "@/components/SocialIcon";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Get in touch with The Brands Door — corporate office in Greater Noida West. Call +91 9818752056.",
+  description: "Get in touch with The Brands Door — corporate office in Greater Noida West. Call +91 9818764200.",
 };
 
 export default function ContactPage() {

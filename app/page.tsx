@@ -231,7 +231,7 @@ export default function Home() {
         <div className="container-x grid items-center gap-12 lg:grid-cols-12">
           <div className="reveal lg:col-span-4">
             <div className="animate-float rounded-3xl bg-mist p-8 sm:p-10">
-              <Image src="/image1/brandsdoor-logo-header.webp" alt="The Brands Door logo" width={1068} height={270} className="h-auto w-full" />
+              <Image src="/image1/BrandsDoor_logo_transparent.png" alt="The Brands Door logo" width={1322} height={356} className="h-auto w-full" />
               <div className="mt-8 grid grid-cols-3 gap-3 text-center">
                 <div><p className="font-display text-3xl font-bold text-brand-600"><Counter to={2012} from={1990} /></p><p className="text-xs text-ink-500">Established</p></div>
                 <div><p className="font-display text-3xl font-bold text-brand-600"><Counter to={32} />+</p><p className="text-xs text-ink-500">Countries</p></div>

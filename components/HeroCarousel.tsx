@@ -5,9 +5,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 
 const slides = [
-  { src: "/image1/carousal4_new.jpg", alt: "The Brands Door digital marketing services" },
+  { src: "/image1/carousal4_200.jpg", alt: "The Brands Door digital marketing services" },
   { src: "/image/carousal2.jpg", alt: "Website design and development" },
-  { src: "/image1/carousal3_new.jpg", alt: "Grow your business online" },
+  { src: "/image1/carousal3_200.jpg", alt: "Grow your business online" },
 ];
 
 const INTERVAL = 5000;

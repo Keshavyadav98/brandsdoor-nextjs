@@ -28,7 +28,7 @@ export default function Footer() {
       <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-brand-600/10 blur-3xl" />
       <div className="container-x relative grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <Image src="/image1/brandsdoor-logo-footer.webp" alt="The Brands Door" width={1068} height={270} className="h-12 w-auto" />
+          <Image src="/image1/BrandsDoor_logo_transparent.png" alt="The Brands Door" width={1322} height={356} className="h-12 w-auto" />
           <p className="mt-5 max-w-sm text-sm leading-relaxed">
             The Brands Door now has a position of created provision and is perfectly prepared to adjust to the new
             improvements that are being offered each day.

@@ -185,10 +185,10 @@ export default function Header() {
         <div className={`container-x flex items-center justify-between gap-6 transition-all duration-300 ${scrolled ? "h-16" : "h-20"}`}>
           <Link href="/" aria-label="The Brands Door home" className="shrink-0">
             <Image
-              src="/image1/brandsdoor-logo-header.webp"
+              src="/image1/BrandsDoor_logo_transparent.png"
               alt="The Brands Door"
-              width={1068}
-              height={270}
+              width={1322}
+              height={356}
               priority
               className={`w-auto transition-all duration-300 ${scrolled ? "h-9" : "h-11"}`}
             />
@@ -247,7 +247,7 @@ export default function Header() {
           }`}
         >
           <div className="flex items-center justify-between border-b border-slate-100 px-5 py-4">
-            <Image src="/image1/brandsdoor-logo-header.webp" alt="The Brands Door" width={1068} height={270} className="h-9 w-auto" />
+            <Image src="/image1/BrandsDoor_logo_transparent.png" alt="The Brands Door" width={1322} height={356} className="h-9 w-auto" />
             <button type="button" onClick={() => setMobileOpen(false)} aria-label="Close menu" className="grid h-10 w-10 place-items-center rounded-full hover:bg-slate-100">
               <X className="h-5 w-5" />
             </button>
