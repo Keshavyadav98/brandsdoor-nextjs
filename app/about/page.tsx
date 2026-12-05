@@ -46,10 +46,10 @@ export default function AboutPage() {
           </div>
           <div className="reveal overflow-hidden rounded-3xl bg-mist shadow-xl">
             <Image
-              src="/image/brand1_v3.jpg"
-              alt="The Brand's Door — digital marketing agency services"
-              width={1280}
-              height={640}
+              src="/image/brandsdoor-digital-marketing-solutions.png"
+              alt="BrandsDoor digital marketing agency – SEO, Google Ads, Meta Ads, web design, video, content and branding services"
+              width={1672}
+              height={941}
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="h-auto w-full"
             />

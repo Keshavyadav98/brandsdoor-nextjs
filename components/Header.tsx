@@ -4,8 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, ChevronRight, Menu, Phone, X } from "lucide-react";
-import { isGroup, nav, site, telHref, type NavGroup, type NavLink } from "@/lib/site";
+import { ChevronDown, ChevronRight, Mail, Menu, Phone, X } from "lucide-react";
+import { isGroup, nav, site, telHref, whatsappHref, type NavGroup, type NavLink } from "@/lib/site";
 import SocialIcon from "./SocialIcon";
 
 function useScrolled(offset = 40) {
@@ -150,29 +150,20 @@ export default function Header() {
       {/* top info bar */}
       <div className="hidden bg-ink-900 text-xs text-slate-300 md:block">
         <div className="container-x flex h-10 items-center justify-between gap-4">
-          <div className="flex items-center gap-5">
-            <Link href="/blog" className="transition hover:text-white">The News</Link>
-            <Link href="/blog" className="transition hover:text-white">Articles / Blogs</Link>
-            <Link href="/about" className="transition hover:text-white">We Serve</Link>
-            <Link href="/contact" className="transition hover:text-white">Join Us</Link>
-          </div>
-          <div className="flex items-center gap-2">
-            <Phone className="h-3.5 w-3.5 text-accent-400" />
-            <span>Enquiry:</span>
-            {site.phones.map((p, i) => (
-              <span key={p}>
-                <a href={telHref(p)} className="font-semibold text-white transition hover:text-accent-400">{p}</a>
-                {i < site.phones.length - 1 && <span className="mx-1 text-slate-500">,</span>}
-              </span>
-            ))}
-          </div>
-          <div className="flex items-center gap-1">
-            {site.social.slice(0, 4).map((s) => (
-              <a key={s.label} href={s.href} aria-label={s.label} className="grid h-7 w-7 place-items-center rounded-full transition hover:bg-white/10 hover:text-accent-400">
-                <SocialIcon name={s.icon} className="h-3.5 w-3.5" />
-              </a>
-            ))}
-          </div>
+          <a
+            href={whatsappHref()}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Chat on WhatsApp: ${site.phones[0]}`}
+            className="flex items-center gap-2 font-semibold text-white transition hover:text-accent-400"
+          >
+            <SocialIcon name="whatsapp" className="h-3.5 w-3.5 text-[#25D366]" />
+            {site.phones[0]}
+          </a>
+          <a href={`mailto:${site.email}`} className="flex items-center gap-2 font-semibold text-white transition hover:text-accent-400">
+            <Mail className="h-3.5 w-3.5 text-accent-400" />
+            {site.email}
+          </a>
         </div>
       </div>
 

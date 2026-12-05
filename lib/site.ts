@@ -27,13 +27,7 @@ export type NavItem = NavLink | NavGroup;
 
 export const nav: NavItem[] = [
   { label: "Home", href: "/" },
-  {
-    label: "About Us",
-    children: [
-      { label: "Who We Are", href: "/about" },
-      { label: "Our Certificates", href: "/certificates" },
-    ],
-  },
+  { label: "About Us", href: "/about" },
   {
     label: "Our Solutions",
     children: [
@@ -67,20 +61,20 @@ export const nav: NavItem[] = [
       { label: "Video Editing", href: "/video-editing" },
       { label: "Content Writing", href: "/content-writing" },
       { label: "IVR Services", href: "/ivr-services" },
-    ],
-  },
-  { label: "The News", children: [{ label: "Article / Blog", href: "/blog" }] },
-  {
-    label: "Bulk SMS",
-    children: [
-      { label: "Bulk SMS", href: "/bulk-sms" },
-      { label: "Promotional SMS", href: "/promotional-sms" },
-      { label: "Transactional SMS", href: "/transactional-sms" },
       { label: "Email Marketing", href: "/email-marketing" },
       { label: "WhatsApp Marketing", href: "/whatsapp-marketing" },
     ],
   },
-  { label: "Portfolio", href: "/#portfolio" },
+  // { label: "The News", children: [{ label: "Article / Blog", href: "/blog" }] },
+  // {
+  //   label: "Bulk SMS",
+  //   children: [
+  //     { label: "Bulk SMS", href: "/bulk-sms" },
+  //     { label: "Promotional SMS", href: "/promotional-sms" },
+  //     { label: "Transactional SMS", href: "/transactional-sms" },
+  //   ],
+  // },
+  { label: "Portfolio", href: "/portfolio" },
   { label: "Contact Us", href: "/contact" },
 ];
 

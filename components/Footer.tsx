@@ -7,9 +7,8 @@ import Year from "./Year";
 
 const quickLinks = [
   { label: "Who We Are", href: "/about" },
-  { label: "Our Certificates", href: "/certificates" },
-  { label: "Article / Blog", href: "/blog" },
-  { label: "Portfolio", href: "/#portfolio" },
+  // { label: "Article / Blog", href: "/blog" },
+  { label: "Portfolio", href: "/portfolio" },
   { label: "Contact Us", href: "/contact" },
 ];
 
@@ -19,7 +18,7 @@ const services = [
   { label: "Social Media Marketing", href: "/social-media-marketing" },
   { label: "Google Ads", href: "/google-ads" },
   { label: "Mobile Applications", href: "/mobile-application" },
-  { label: "Bulk SMS", href: "/bulk-sms" },
+  // { label: "Bulk SMS", href: "/bulk-sms" },
 ];
 
 export default function Footer() {
