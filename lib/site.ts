@@ -4,7 +4,7 @@ export const site = {
   url: "https://www.brandsdoor.in",
   phones: ["+91-9818764200"],
   whatsapp: "919818764200",
-  email: "info@thebrandsdoor.com",
+  email: "info@brandsdoor.co.in",
   web: "www.thebrandsdoor.com",
   address: ["C-337A & 337B, 3rd Floor, Golden I", "Techzone 4, Greater Noida West", "Gautam Buddha Nagar, Uttar Pradesh-201306"],
   social: [

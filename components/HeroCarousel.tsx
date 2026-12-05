@@ -2,29 +2,29 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
-  { src: "/image1/carousal4_200.jpg", alt: "The Brands Door digital marketing services" },
-  { src: "/image/carousal2.jpg", alt: "Website design and development" },
-  { src: "/image1/carousal3_200.jpg", alt: "Grow your business online" },
+  { src: "/image/banner-digital-marketing-company.png", alt: "BrandsDoor digital marketing company – SEO, branding, web development and more" },
+  { src: "/image/banner-social-ads-experts.png", alt: "BrandsDoor social media and digital ads experts – Meta, Google, LinkedIn and YouTube Ads" },
+  { src: "/image/banner-social-media-marketing.png", alt: "BrandsDoor social media marketing services" },
+  { src: "/image/banner-digital-marketing-expert.png", alt: "BrandsDoor digital marketing expert – 360 degree solutions" },
 ];
 
 const INTERVAL = 5000;
 
 export default function HeroCarousel() {
   const [index, setIndex] = useState(0);
-  const [playing, setPlaying] = useState(true);
   const [hovered, setHovered] = useState(false);
   const touchX = useRef<number | null>(null);
 
   const go = useCallback((n: number) => setIndex((n + slides.length) % slides.length), []);
 
   useEffect(() => {
-    if (!playing || hovered) return;
+    if (hovered) return;
     const id = setTimeout(() => go(index + 1), INTERVAL);
     return () => clearTimeout(id);
-  }, [index, playing, hovered, go]);
+  }, [index, hovered, go]);
 
   return (
     <section
@@ -45,8 +45,8 @@ export default function HeroCarousel() {
         if (e.key === "ArrowLeft") go(index - 1);
       }}
     >
-      {/* banners have text baked in, so keep their full 12:5 frame on every screen */}
-      <div className="relative aspect-[12/5] w-full">
+      {/* banners have text baked in, so keep their full ~3:1 frame on every screen */}
+      <div className="relative aspect-[2164/727] w-full">
         {slides.map((s, i) => (
           <div
             key={s.src}
@@ -79,39 +79,6 @@ export default function HeroCarousel() {
         </button>
       ))}
 
-      {/* progress dots */}
-      <div className="absolute bottom-2 left-1/2 flex -translate-x-1/2 scale-75 items-center gap-2 rounded-full bg-ink-900/40 px-3 py-2 backdrop-blur sm:bottom-6 sm:scale-100">
-        {slides.map((_, i) => (
-          <button
-            key={i}
-            type="button"
-            aria-label={`Go to slide ${i + 1}`}
-            aria-current={i === index}
-            onClick={() => go(i)}
-            className={`relative h-2 overflow-hidden rounded-full bg-white/40 transition-all duration-300 ${i === index ? "w-10" : "w-2 hover:bg-white/70"}`}
-          >
-            {i === index && (
-              <span
-                key={`${index}-${playing && !hovered}`}
-                className="absolute inset-y-0 left-0 bg-white"
-                style={{
-                  width: playing && !hovered ? undefined : "100%",
-                  animation: playing && !hovered ? `hero-progress ${INTERVAL}ms linear forwards` : undefined,
-                }}
-              />
-            )}
-          </button>
-        ))}
-        <button
-          type="button"
-          onClick={() => setPlaying((p) => !p)}
-          aria-label={playing ? "Pause slideshow" : "Play slideshow"}
-          className="ml-1 grid h-5 w-5 place-items-center text-white/80 hover:text-white"
-        >
-          {playing ? <Pause className="h-3 w-3" /> : <Play className="h-3 w-3" />}
-        </button>
-      </div>
-      <style>{`@keyframes hero-progress { from { width: 0 } to { width: 100% } }`}</style>
     </section>
   );
 }
