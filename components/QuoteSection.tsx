@@ -2,7 +2,7 @@ import { Lock, Phone } from "lucide-react";
 import { site, telHref } from "@/lib/site";
 import QuoteForm from "./QuoteForm";
 
-export default function QuoteSection({ subject }: { subject?: string }) {
+export default function QuoteSection({ subject, service }: { subject?: string; service?: string }) {
   return (
     <section className="bg-mist py-16 sm:py-20">
       <div className="container-x">
@@ -26,7 +26,7 @@ export default function QuoteSection({ subject }: { subject?: string }) {
             </div>
           </div>
           <div className="p-8 sm:p-10 lg:col-span-3">
-            <QuoteForm subject={subject} />
+            <QuoteForm subject={subject} service={service} />
           </div>
         </div>
       </div>
